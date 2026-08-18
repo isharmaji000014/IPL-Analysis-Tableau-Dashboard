@@ -103,12 +103,6 @@ The dashboard helps users understand:
 
 ---
 
-## 🖥️ Dashboard Preview
-
-![IPL Analysis Dashboard](Images/IPL_Analysis_Dashboard.png)
-
----
-
 ## 📂 Project Structure
 
 ```text
